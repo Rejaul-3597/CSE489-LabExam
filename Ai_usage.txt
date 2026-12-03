@@ -1,0 +1,108 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: Rejaul Karim Mahi
+Student ID: 24241303
+Assignment: CSE 489 Lab Exam - Smart Geo-Tagged Landmarks (Flutter)
+Date: 3 December 2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[ ] ChatGPT
+[ ] GitHub Copilot
+[ ] Google Gemini
+[X] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[X] Learning/understanding concepts
+[X] Debugging my code
+[X] Generating code snippets
+[X] Writing text content
+[ ] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+I used Claude (Anthropic AI assistant, through the Claude chat app) as a supporting tool during the development of this application.
+
+Estimated overall development contribution:
+- AI assistance: 50%
+- Personal contribution: 50%
+
+This estimation considers the entire development process, including understanding requirements, code generation, project configuration, integration, debugging, testing and submission, rather than only the number of lines of code written.
+
+What the AI did:
+- Assisted in understanding the exam requirements and API documentation.
+- Generated the initial Dart code for the application, including API integration, SQLite repository and WorkManager synchronization.
+- Assisted with the implementation of the four tabs, map markers, landmark visit flow, add/delete/restore functionality and offline queue.
+- Suggested solutions for dependency conflicts and technical errors.
+- Explained the code structure, functionality and implementation concepts.
+- Assisted in preparing README.txt and the AI usage declaration.
+
+What I did myself:
+- Obtained my API key and manually tested the API endpoints.
+- Set up Flutter, VS Code, Android Studio, Android emulator Pixel 8 API 35 and Git.
+- Created the Flutter project, integrated the generated code and configured the required packages.
+- Resolved dependency conflicts with AI guidance and verified the application using flutter analyze.
+- Ran and tested all application features, including landmark sorting, score filtering, map markers, background polling, activity screen, camera functionality, soft deletion and restoration.
+- Tested offline functionality using airplane mode and verified synchronization after reconnecting to the internet.
+- Created the GitHub repository, committed and pushed the project, and completed the final submission.
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: app/lib/main.dart
+Section: Initial application structure and code generation
+
+File: app/lib/config.dart
+Section: API configuration
+
+File: app/lib/data/*
+Section: API client, SQLite database, repository, location and WorkManager synchronization
+
+File: app/lib/models/*
+Section: Landmark and Visit models
+
+File: app/lib/screens/*
+Section: Initial implementation of Map, Landmarks, Activity, Add/View tabs and home shell
+
+File: app/lib/widgets/*
+Section: Dialogs, details sheet, visit flow, image and offline banner
+
+File: app/lib/utils/*
+Section: Score color scale and formatting
+
+File: app/android/app/src/main/AndroidManifest.xml
+Section: Android permissions
+
+File: README.txt
+Section: Initial documentation draft
+
+AI assisted with initial code generation and technical guidance, while I was responsible for project configuration, code integration, execution, debugging with AI assistance, functional testing, verification and final submission.
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: Rejaul Karim Mahi
+Date: 3 December 2026
+
+============================================================
+Save as: docs/AI_Declaration.txt
+============================================================
